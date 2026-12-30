@@ -1,0 +1,21 @@
+#rank-strip,dialog{border:1px solid var(--b);border-radius:18px;background:var(--s);color:var(--i);padding:clamp(15px,3vw,28px)}
+#rank-strip{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin:0 auto 28px;width:min(1120px,92%)}
+#rank-strip p,.warning{font-size:14px;margin:5px 0}
+.filter,.rank-profile,.rank-row{display:flex;gap:10px;align-items:center}
+dialog{width:min(92%,520px);background:var(--p);max-height:87dvh}
+dialog::backdrop{background:#08232188;backdrop-filter:blur(5px)}
+dialog h2{font-size:27px;margin:0}
+dialog input,.code{display:block;padding:12px;border:1px solid var(--b);border-radius:10px;margin:8px 0;width:100%;color:inherit;background:var(--s);font:inherit;overflow-wrap:anywhere}
+dialog button{margin:4px 0}
+.rank-profile,.rank-row{padding:12px;border-bottom:1px solid var(--b);overflow-wrap:anywhere}
+.points,.rank-row em{margin-left:auto;color:var(--a);font-weight:bold;white-space:nowrap}
+.rank-row.mine,.code{background:var(--s)}
+.top-three .pos,.error,.rank-err{color:var(--o)}
+.eyebrow,.pos{font-size:12px;letter-spacing:.08em;font-weight:700;color:var(--a)}
+.hr{border-top:1px solid var(--b);margin:20px 0}
+.modes{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.modes button{border-radius:15px;text-align:left;padding:16px;white-space:normal}
+.modes span{display:block;font-size:13px;font-weight:400;margin-top:5px;line-height:1.5}
+#clock{font-variant-numeric:tabular-nums;color:var(--o)}
+@media(max-width:650px){.modes button{padding:12px;font-size:15px}nav button{font-size:13px;padding:9px 4px}nav{gap:0}#account-open{max-width:41%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.testing #rank-strip{display:none}
